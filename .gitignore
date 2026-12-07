@@ -1,0 +1,18 @@
+# Consignes externes fournies a part : jamais versionnees
+enset_designpatterns_agent_docs/
+
+# Build
+target/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Rapports temporaires de generation
+*.tmp
